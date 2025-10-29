@@ -1,0 +1,5 @@
+mydb_high = (DESCRIPTION=(ADDRESS=(PROTOCOL=TCPS)(HOST=example.oracle.com)(PORT=1522))(CONNECT_DATA=(SERVICE_NAME=mydb_high.example.oraclecloud.com)))
+
+mydb_medium = (DESCRIPTION=(ADDRESS=(PROTOCOL=TCPS)(HOST=example.oracle.com)(PORT=1522))(CONNECT_DATA=(SERVICE_NAME=mydb_medium.example.oraclecloud.com)))
+
+mydb_low = (DESCRIPTION=(ADDRESS=(PROTOCOL=TCPS)(HOST=example.oracle.com)(PORT=1522))(CONNECT_DATA=(SERVICE_NAME=mydb_low.example.oraclecloud.com)))
