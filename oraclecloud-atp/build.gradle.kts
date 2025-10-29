@@ -20,4 +20,9 @@ dependencies {
     implementation(libs.oracle.security.cert)
     implementation(libs.oracle.security.core)
     implementation(libs.oracle.xml.xdb)
+
+    testImplementation(mn.micronaut.test.junit5)
+    testImplementation(libs.junit.jupiter.api)
+    testImplementation(libs.mockito.core)
+    testRuntimeOnly(libs.junit.jupiter.engine)
 }
